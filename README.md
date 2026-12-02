@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Freshly Cosmetics® is a natural dermocosmetics brand offering a wide range of skincare, haircare, bodycare and makeup products. The online store provides detailed ingredient glossaries, personalized routine recommendations, and a loyalty program. Customers can shop across multiple European markets, benefit from free shipping over €100, and access support through a dedicated Freshly Club. The brand emphasizes natural ingredients and sustainable packaging, positioning itself as a premium beauty retailer.
+Freshly Cosmetics® is a natural dermocosmetics brand based in Spain, offering a wide range of skin‑care, hair‑care and makeup products formulated with clinically tested ingredients. The company emphasizes sustainability, cruelty‑free formulations, and personalized beauty routines, providing detailed ingredient glossaries, product guides, and a loyalty programme for customers.
 
-**Areas:** Company · Beauty · Skincare · Cosmetics · E-commerce
+**Areas:** Dermocosmetics · Skincare · Haircare · Bodycare · Makeup · Kids · Pregnancy · Vegan
 
 ## Freshly Cosmetics on APIs.io
 
@@ -86,14 +86,11 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.freshlycosmetics.com/)
-- [Blog](https://www.freshlycosmetics.com/en/blog)
-- [Terms of service](https://www.freshlycosmetics.com/en/index.php?controller=ConditionsPage)
-- [Privacy policy](https://www.freshlycosmetics.com/en/index.php?controller=PrivacyPage)
+- [Website](https://www.freshlycosmetics.com/en/)
 
 ## API Evangelist rating
 
-**Kin Score 8.3** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 3.3** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
@@ -101,8 +98,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 2.4 |
-| Access clarity | 17.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
 
 **Agent readiness 5.9** — agent-aware
 
@@ -135,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/freshly-cosmetics/](https://apis.io/providers/freshly-cosmetics/).
 
